@@ -1,4 +1,32 @@
-# Kata 1
+<h1 align="center">Kata 1 · Java Development Workflow</h1>
+
+<p align="center">
+  <strong>Getting started with Java, Maven, and IntelliJ IDEA</strong><br>
+  Practice the development workflow with small domain classes and Git branches.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-orange" alt="Java 21">
+  <img src="https://img.shields.io/badge/Maven-build-C71A36" alt="Maven build tool">
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-IDE-7B42BC" alt="IntelliJ IDEA">
+  <img src="https://img.shields.io/badge/Git-version_control-F05032" alt="Git version control">
+</p>
+
+<p align="center">
+  <a href="#compilation-and-execution">Quick start</a> ·
+  <a href="#branches-and-git-workflow">Branches</a> ·
+  <a href="#video">Video demo</a> ·
+  <a href="#clone-verification">Verification</a>
+</p>
+
+## Table of contents
+
+| # | Section | # | Section |
+| :---: | --- | :---: | --- |
+| 1 | [Objective](#objective) | 5 | [Branches and Git workflow](#branches-and-git-workflow) |
+| 2 | [Compilation and execution](#compilation-and-execution) | 6 | [Clone verification](#clone-verification) |
+| 3 | [Technologies](#technologies) | 7 | [Video](#video) |
+| 4 | [Project structure](#project-structure) | 8 | [Shortcuts](#shortcuts) |
 
 ## Objective
 
@@ -25,7 +53,7 @@ mvn exec:java
 
 The Java source is in `src/main/java/software/ulpgc/katas`. Each branch contains a `Main.java` that runs a small example using that branch's domain class.
 
-## Branches
+## Branches and Git Workflow
 
 | Branch | Domain class | Example |
 | --- | --- | --- |
@@ -33,7 +61,7 @@ The Java source is in `src/main/java/software/ulpgc/katas`. Each branch contains
 | [`student-version`](https://github.com/ikigachi/kata1/tree/student-version) | `Student` | Calculates a student's average grade and checks whether they passed. |
 | [`task-version`](https://github.com/ikigachi/kata1/tree/task-version) | `Task` | Prints a task's status and checks whether it is complete. |
 
-## Git Workflow
+### Git Workflow
 
 The usual workflow was:
 
