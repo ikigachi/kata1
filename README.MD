@@ -8,15 +8,24 @@ The project was repeated several times using small domain classes in order to pr
 
 ## Compilation and execution
 
-```
-mvn clean compile
+From the project root on `task-version`, run the tests and the example with JDK 21 and Maven.
+
+```sh
+mvn clean test
 mvn exec:java
 ```
+
+### Task validation
+
+A task needs a nonblank title in either state. Its status is `Pending` when `completed` is false and `Completed` when it is true. The example prints `Pending` and `Completed: false`.
+
+The record constructor rejects invalid values with `IllegalArgumentException`. [TaskTest](src/test/java/software/ulpgc/katas/TaskTest.java) checks valid examples, boundary conditions and invalid input.
 
 ## Technologies
 
 - Java 21
 - Maven
+- JUnit Jupiter 5.11.4 (tests only)
 - IntelliJ IDEA
 - Git
 - GitHub
@@ -48,14 +57,14 @@ git push
 To verify that the project works outside the original folder, the repository can be cloned with:
 
 ```
-git clone https://github.com/ikigachi/kata1.git
+git clone --branch task-version https://github.com/ikigachi/kata1.git
 ```
 
 Then:
 
 ```
 cd kata1
-mvn clean compile
+mvn clean test
 mvn exec:java
 ```
 
