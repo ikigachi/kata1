@@ -8,15 +8,24 @@ The project was repeated several times using small domain classes in order to pr
 
 ## Compilation and execution
 
-```
-mvn clean compile
+From the project root on `book-version`, run the tests and the example with JDK 21 and Maven.
+
+```sh
+mvn clean test
 mvn exec:java
 ```
+
+### Book validation
+
+A book needs a nonblank title and at least one page. `isLong()` returns `false` at 300 pages and `true` from 301 pages onward. The example uses *The Hobbit* with 310 pages.
+
+The record constructor rejects invalid values with `IllegalArgumentException`. [BookTest](src/test/java/software/ulpgc/katas/BookTest.java) checks valid examples, boundary conditions and invalid input.
 
 ## Technologies
 
 - Java 21
 - Maven
+- JUnit Jupiter 5.11.4 (tests only)
 - IntelliJ IDEA
 - Git
 - GitHub
@@ -48,14 +57,14 @@ git push
 To verify that the project works outside the original folder, the repository can be cloned with:
 
 ```
-git clone https://github.com/ikigachi/kata1.git
+git clone --branch book-version https://github.com/ikigachi/kata1.git
 ```
 
 Then:
 
 ```
 cd kata1
-mvn clean compile
+mvn clean test
 mvn exec:java
 ```
 
