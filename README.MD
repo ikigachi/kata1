@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-21-orange" alt="Java 21">
-  <img src="https://img.shields.io/badge/Maven-build-C71A36" alt="Maven build tool">
+  <img src="https://img.shields.io/badge/Maven-3.9.16-C71A36" alt="Maven 3.9.16">
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-IDE-7B42BC" alt="IntelliJ IDEA">
   <img src="https://img.shields.io/badge/Git-version_control-F05032" alt="Git version control">
 </p>
@@ -36,9 +36,10 @@ The project was repeated several times using small domain classes in order to pr
 
 ## Compilation and execution
 
-From the project root on `student-version`, run the tests and the example with JDK 21 and Maven.
+From the project root on `student-version`, run the tests and the example with JDK 21 and Apache Maven 3.9.16.
 
 ```sh
+mvn --version
 mvn clean test
 mvn exec:java
 ```
@@ -52,7 +53,7 @@ The record constructor rejects invalid values with `IllegalArgumentException`. [
 ## Technologies
 
 - Java 21
-- Maven
+- Apache Maven 3.9.16
 - JUnit Jupiter 5.11.4 (tests only)
 - IntelliJ IDEA
 - Git
