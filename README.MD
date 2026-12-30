@@ -1,5 +1,7 @@
 # Kata 1
 
+![Maven 3.9.16](https://img.shields.io/badge/Maven-3.9.16-C71A36)
+
 ## Objective
 
 The objective of this kata is to become familiar with IntelliJ IDEA and with the basic development workflow using Java, Maven, Git, and GitHub.
@@ -8,9 +10,10 @@ The project was repeated several times using small domain classes in order to pr
 
 ## Compilation and execution
 
-From the project root on `book-version`, run the tests and the example with JDK 21 and Maven.
+From the project root on `book-version`, run the tests and the example with JDK 21 and Apache Maven 3.9.16.
 
 ```sh
+mvn --version
 mvn clean test
 mvn exec:java
 ```
@@ -24,7 +27,7 @@ The record constructor rejects invalid values with `IllegalArgumentException`. [
 ## Technologies
 
 - Java 21
-- Maven
+- Apache Maven 3.9.16
 - JUnit Jupiter 5.11.4 (tests only)
 - IntelliJ IDEA
 - Git
